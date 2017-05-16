@@ -1,5 +1,3 @@
-# References
-
 ## HTTP
 * https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177
 * https://code.tutsplus.com/tutorials/an-introduction-to-cookies--net-12482
@@ -37,10 +35,13 @@
 ## VueJS
 * https://vuejs.org/v2/guide/
 
-## Lodash
+## Lodash (Utility Library)
 * https://lodash.com/docs/4.17.4
 
-## ObjectionJS
+## KnexJS (SQL Builder)
+http://knexjs.org/
+
+## ObjectionJS (ORM)
 * http://vincit.github.io/objection.js/
 
 ## Git
