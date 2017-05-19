@@ -34,6 +34,7 @@
 
 ## VueJS
 * https://vuejs.org/v2/guide/
+* Vue Router - https://github.com/vuejs/vue-router
 
 ## Lodash (Utility Library)
 * https://lodash.com/docs/4.17.4
