@@ -1,9 +1,9 @@
 ### Conventions:
 
 #### Tables:
-Table Name: PascalCase
-
-Column Name: camelCase
+Table Name: PascalCase  
+Column Name: camelCase  
+(Note: All columns are non-nullable except timestamps)
  * id: int
  * status: string
  * createdAt: timestamp
