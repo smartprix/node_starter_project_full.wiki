@@ -1,5 +1,5 @@
 #### Database Table:
-Table Name: PascalCase  
+Table Name: PascalCase (Singular)  
 Column Name: camelCase  
 (Note: All columns are non-nullable except timestamps)
  * id: int
