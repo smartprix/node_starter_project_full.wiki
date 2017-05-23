@@ -1,6 +1,4 @@
-### Conventions:
-
-#### Tables:
+#### Database Table:
 Table Name: PascalCase  
 Column Name: camelCase  
 (Note: All columns are non-nullable except timestamps)
