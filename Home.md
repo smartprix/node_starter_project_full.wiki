@@ -1,8 +1,9 @@
 ### Conventions:
 
 #### Tables:
-  Table Name: PascalCase
-  Column Name: camelCase
+Table Name: PascalCase
+
+Column Name: camelCase
  * id: int
  * status: string
  * createdAt: timestamp
