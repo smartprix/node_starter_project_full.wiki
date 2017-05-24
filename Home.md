@@ -20,3 +20,4 @@ Column Name: camelCase
 9. make list component
 10. make single item & form component
 11. add to right modal
+12. add to sidebar & routes
