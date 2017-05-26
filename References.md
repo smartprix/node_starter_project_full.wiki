@@ -46,7 +46,8 @@ http://knexjs.org/
 * http://vincit.github.io/objection.js/
 
 ## Git
-http://marklodato.github.io/visual-git-guide/index-en.html (Visual)
+* http://marklodato.github.io/visual-git-guide/index-en.html (Visual)
+* https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet#git (Shortcuts Cheatsheet)
 
 ## Basics of SQL
 
