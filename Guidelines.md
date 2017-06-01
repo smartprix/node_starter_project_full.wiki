@@ -21,3 +21,18 @@ Column Name: camelCase
 10. make single item & form component
 11. add to right modal
 12. add to sidebar & routes
+
+### Frontend:
+* Forms 
+  * do not mark all fields required
+  * labels should be well formatted
+    * eg. timeLimit => Time Limit (Minutes)
+  * keep values in human readable format
+    * eg. timeLimit seconds => minutes
+  * give dropdown or checkbox (to select fields) from defined choices
+  * use suggest component
+  * show fields in correct order and group relevant fields together
+  * gutter should not be more than 12 between columns
+  * utilize all 24 columns (don't leave empty columns on right side)
+  * do not show id, where you can show name
+    * eg. user -> userId(12) [WRONG], instead use, User Name(Aarush) [Correct]
