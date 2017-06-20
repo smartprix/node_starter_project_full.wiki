@@ -5,9 +5,12 @@
 ## HTML
 * https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics
 * https://css-tricks.com/guides/beginner/
+* http://htmlreference.io
 
 ## CSS
 * https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS
+* http://cssreference.io
+* Flexbox - https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
 ## JSON
 * https://www.copterlabs.com/json-what-it-is-how-it-works-how-to-use-it/
