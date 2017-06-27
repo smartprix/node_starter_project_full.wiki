@@ -35,7 +35,7 @@
 * https://developers.google.com/web/fundamentals/getting-started/primers/async-functions
 * https://egghead.io/lessons/javascript-write-an-asynchronous-function-with-async-await (video)
 
-### Javascript Best Practices
+## Javascript Best Practices
 * https://github.com/ryanmcdermott/clean-code-javascript
 
 ## VueJS
