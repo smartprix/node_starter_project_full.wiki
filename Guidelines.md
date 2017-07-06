@@ -1,4 +1,7 @@
-### Database Table:
+#### Javascript Clean Coding
+* https://github.com/ryanmcdermott/clean-code-javascript
+
+#### Database Table:
 Table Name: PascalCase (Singular)  
 Column Name: camelCase  
 (Note: All columns are non-nullable except timestamps)
