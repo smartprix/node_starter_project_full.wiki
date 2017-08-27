@@ -75,5 +75,6 @@ http://knexjs.org/
 ## Chrome DEV Tools
 * https://www.youtube.com/watch?v=kUKjlhSu4Rw
 * https://www.youtube.com/watch?v=UURZFzk92bU
+* https://umaar.com/dev-tips/
 
 ## Tooling
