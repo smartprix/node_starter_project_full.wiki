@@ -37,6 +37,7 @@
 
 ## Javascript Best Practices
 * https://github.com/ryanmcdermott/clean-code-javascript
+* *Node Best Practices*: https://github.com/i0natan/nodebestpractices
 
 ## Code Review
 Eventually you'd need to do code review of code that your team members have written. Ensure that it conforms to the best practices described in (https://github.com/ryanmcdermott/clean-code-javascript). Here are some more tips for code review:
