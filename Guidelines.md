@@ -1,5 +1,6 @@
 #### Javascript Clean Coding
 * https://github.com/ryanmcdermott/clean-code-javascript
+* https://github.com/i0natan/nodebestpractices
 
 #### Database Table:
 Table Name: PascalCase (Singular)  
